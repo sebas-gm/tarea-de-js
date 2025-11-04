@@ -1,0 +1,75 @@
+// 1
+let firstName = "Sebastian";
+let lastName = "Andia";
+let fullName = firstName + " " + lastName;
+console.log("Nombre completo:", fullName);
+
+// 2
+let nombre = "Sebastian";
+let edad = 20;
+let ciudad = "Cochabamba";
+console.log("Nombre:", nombre);
+console.log("Edad:", edad);
+console.log("Ciudad:", ciudad);
+
+// 3
+let numero1 = 8;
+let numero2 = 4;
+
+console.log("Suma:", numero1 + numero2);
+console.log("Resta:", numero1 - numero2);
+console.log("Multiplicación:", numero1 * numero2);
+console.log("División:", numero1 / numero2);
+
+// 4
+let puntos = 10;
+puntos += 7;
+console.log("Puntos totales:", puntos);
+
+// 5
+let contador = 10;
+contador++; // Aumenta en 1
+console.log("Contador después de aumentar:", contador);
+contador--; // Disminuye en 1
+console.log("Contador después de disminuir:", contador);
+
+// 6
+let num3 = 15;
+let num4 = 4;
+console.log("Resto de la división:", num3 % num4);
+
+// 7
+let personaEdad = 18;
+if (personaEdad >= 18) {
+  console.log("Es mayor de edad");
+} else {
+  console.log("Es menor de edad");
+}
+
+// 8
+let a = 5;
+let b = 10;
+console.log("a > b:", a > b);
+console.log("a < b:", a < b);
+console.log("a == b:", a == b);
+console.log("a === b:", a === b);
+console.log("a != b:", a != b);
+console.log("a !== b:", a !== b);
+
+// 9
+let nota1 = 8;
+let nota2 = 6;
+let nota3 = 7;
+let promedio = (nota1 + nota2 + nota3) / 3;
+console.log("Promedio:", promedio);
+if (promedio >= 6) {
+  console.log("El alumno aprobó");
+} else {
+  console.log("El alumno no aprobó");
+}
+
+// 10
+let base = 5;
+let altura = 8;
+let area = (base * altura) / 2;
+console.log("Área del triángulo:", area);
